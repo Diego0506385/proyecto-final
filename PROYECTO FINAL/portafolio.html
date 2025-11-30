@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portafolio — DIEGO GUTIEREEZ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Reusar navbar (o incluir por server-side/partials) -->
+  <main class="container mx-auto px-4 py-12">
+    <h1 class="text-3xl font-bold">Mis proyectos</h1>
+    <p class="text-gray-600 mt-2">Galería con detalles en modal.</p>
+
+    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- tarjeta de proyecto -->
+      <div class="bg-white rounded-lg shadow overflow-hidden">
+        <img src="img/proyecto.jpg" class="w-full h-40 object-cover" alt="">
+        <div class="p-4">
+          <h3 class="font-semibold">Proyecto 1</h3>
+          <p class="text-sm text-gray-600 mt-2">Resumen.</p>
+          <div class="mt-4 flex gap-2">
+            <button class="open-modal px-3 py-1 border rounded text-sm" data-modal-target="modal1">Detalle</button>
+            <a href="#" class="px-3 py-1 text-sm">Ver demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- más tarjetas... -->
+    </div>
+  </main>
+
+  <!-- Modal ejemplo -->
+  <div id="modal1" class="fixed inset-0 hidden items-center justify-center z-50">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="relative bg-white rounded-lg max-w-3xl mx-4 overflow-hidden">
+      <div class="p-4 flex justify-between items-start">
+        <div>
+          <h2 class="text-xl font-semibold">Proyecto 1</h2>
+          <p class="text-sm text-gray-600 mt-1">Detalles y tecnologías: HTML, Tailwind, JS</p>
+        </div>
+        <button class="close-modal p-2">✕</button>
+      </div>
+      <div class="p-4">
+        <img src="assets/images/proyecto1.jpg" class="w-full h-64 object-cover rounded" alt="">
+        <p class="mt-4 text-gray-700">Descripción extendida del proyecto, desafíos, soluciones y enlaces a código o demo.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

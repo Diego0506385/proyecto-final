@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DIEGO GUTIEREEZ — Portafolio</title>
+
+  <!-- Tailwind CDN (v4) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="img/logo web.png" alt="Logo" class="w-10 h-10 rounded-full object-cover"/>
+        <span class="font-semibold text-lg"></span>
+      </a>
+
+      <nav class="hidden md:flex gap-6 items-center">
+        <a href="index.html" class="hover:underline">Home</a>
+        <a href="portafolio.html" class="hover:underline">Portafolio</a>
+        <a href="sobre-mi.html" class="hover:underline">Sobre mí</a>
+        <a href="contacto.html" class="hover:underline">Contacto</a>
+        <a href="blog.html" class="text-sm px-3 py-2 border rounded">Blog</a>
+      </nav>
+
+      <!-- Mobile button -->
+      <button id="menu-btn" aria-label="Abrir menú" class="md:hidden p-2 rounded hover:bg-gray-100">
+        <svg id="menu-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden border-t">
+      <div class="px-4 py-4 flex flex-col gap-3">
+        <a href="index.html" class="py-2">Home</a>
+        <a href="portafolio.html" class="py-2">Portafolio</a>
+        <a href="sobre-mi.html" class="py-2">Sobre mí</a>
+        <a href="contacto.html" class="py-2">Contacto</a>
+        <a href="blog.html" class="py-2">Blog</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="container mx-auto px-4 py-12">
+    <section class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <p class="text-sm text-indigo-600 font-semibold">Hola, soy</p>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mt-1">Diego Gutierrez Desarrollador Web</h1>
+        <p class="mt-4 text-gray-600 max-w-xl">
+          Creo interfaces accesibles y experiencias web responsivas. Me especializo en HTML, CSS (Tailwind) y JavaScript.
+        </p>
+        <div class="mt-6 flex gap-3">
+          <a href="portafolio.html" class="px-5 py-3 bg-indigo-600 text-white rounded shadow hover:bg-indigo-700">Ver portafolio</a>
+          <a href="contacto.html" class="px-5 py-3 border rounded hover:bg-gray-100">Contactarme</a>
+        </div>
+
+        <!-- Servicios (cards) -->
+        <div class="mt-10 grid sm:grid-cols-2 gap-4">
+          <div class="p-4 bg-white rounded-lg shadow-sm">
+            <h3 class="font-semibold">Frontend</h3>
+            <p class="text-sm text-gray-600 mt-1">Interfaces responsivas con enfoque en accesibilidad.</p>
+          </div>
+          <div class="p-4 bg-white rounded-lg shadow-sm">
+            <h3 class="font-semibold">UI/UX</h3>
+            <p class="text-sm text-gray-600 mt-1">Prototipos y testing de usabilidad.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel simple -->
+      <div class="relative">
+        <div id="hero-carousel" class="rounded-lg overflow-hidden shadow-lg">
+          <img src="img/proyecto 1.jpg" alt="Proyecto 1" class="w-full h-64 object-cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- Portafolio destacado -->
+    <section class="mt-14">
+      <h2 class="text-2xl font-semibold">Proyectos destacados</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+        <!-- Card ejemplo -->
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img src="img/proyecto destacados.jpg" alt="Proyecto" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold">Proyecto A</h3>
+            <p class="text-sm text-gray-600 mt-2">Sitio web responsivo desarrollado con HTML, CSS y JavaScript, diseñado para mostrar información personal, habilidades y contacto de forma clara y moderna.</p>
+            <div class="mt-4 flex gap-2">
+              <button class="open-modal px-3 py-1 border rounded text-sm" data-modal-target="modal-proj-1">Ver</button>
+              <a href="#" class="px-3 py-1 text-sm">Código</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Repite cards según necesites -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t mt-16">
+    <div class="container mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-sm">© <span id="year"></span>  Desarrollador Web</p>
+      <div class="flex gap-3">
+        <a href="#" class="text-sm">GitHub</a>
+        <a href="#" class="text-sm">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
